@@ -1,0 +1,13 @@
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /cgi-bin/
+Disallow: /wp-*.php/
+Disallow: /category/*.?/*
+Disallow: /tag/*.?/*
+Disallow: /wp-content/.?/*
+Allow: /wp-includes/*.js
+Allow: /wp-includes/*.css
+Allow: /*.css$
+Allow: /*.js$
+
+Sitemap: https://sunriseimportsexports.com/sitemap_index.xml
