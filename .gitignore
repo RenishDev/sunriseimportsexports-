@@ -5,3 +5,5 @@ desktop.ini
 *.log
 .vscode/
 .idea/
+
+.vercel
